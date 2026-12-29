@@ -1,0 +1,79 @@
+site_name: Incidents segurs
+site_description: "Què fer quan ja t'han atacat: contenir, guardar proves, reconstruir els fets, avisar a temps i tancar amb un informe"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Incidents-Segurs/
+repo_url: https://github.com/diegogonzalez48/Incidents-Segurs
+repo_name: Incidents-Segurs
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - "Inici": index.md
+  - "1 · Abans":
+      - "L0 · Què és un incident": l0-que-es.md
+      - "L1 · Preparar-se": l1-preparar.md
+  - "2 · Durant":
+      - "L2 · La primera hora": l2-primera-hora.md
+      - "L3 · Guardar proves": l3-proves.md
+      - "L4 · Reconstruir els fets": l4-cronologia.md
+      - "L5 · Avisar": l5-avisar.md
+  - "3 · Després":
+      - "L6 · Treure'l i tornar": l6-tornar.md
+      - "L7 · Informe i lliçons": l7-informe.md
+  - "4 · Laboratoris":
+      - "Lab 1 · La trucada de les 8:52": labs/lab1.md
+      - "Lab 2 · Divendres a les 18.40": labs/lab2.md
+  - "Annexos":
+      - "A · Plantilles": annexos/plantilles.md
+      - "B · Ús als mòduls": annexos/moduls.md
+  - "Bibliografia oficial": bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true

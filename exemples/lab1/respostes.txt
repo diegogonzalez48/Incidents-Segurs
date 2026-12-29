@@ -1,0 +1,9 @@
+# Hores en UTC, HH:MM:SS
+ip =
+usuari =
+intents =
+entrada =
+compte =
+persistencia =
+megues =
+fuga =
