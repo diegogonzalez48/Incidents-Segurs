@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Cal avisar o no?</title>
+<desc id="d">Si no hi ha dades personals afectades, es registra i es miren altres obligacions. Si el risc és improbable, no es notifica però s&#x27;escriu per què. Si hi ha risc, 72 hores per avisar l&#x27;autoritat. Si el risc és alt, també a les persones.</desc>
+<defs><marker id="f48606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#48606a"/></marker><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker></defs>
+<rect x="1" y="1" width="798" height="428" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Cal avisar o no?</text>
+<rect x="28" y="64" width="330" height="52" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="193" y="96" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Hi ha dades personals afectades?</text>
+<polyline points="362,90 466,90" fill="none" stroke="#48606a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f48606a)"/>
+<text x="414" y="82" font-size="13" fill="#48606a" text-anchor="middle" font-weight="700">no</text>
+<rect x="470" y="65" width="302" height="50" rx="8" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="484" y="86" font-size="14" fill="#48606a" text-anchor="start" font-weight="700">Registra-ho igualment</text>
+<text x="484" y="105" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">i mira NIS2, ENS i contractes</text>
+<rect x="28" y="148" width="330" height="52" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="193" y="180" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Hi ha risc per a les persones?</text>
+<polyline points="362,174 466,174" fill="none" stroke="#48606a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f48606a)"/>
+<text x="414" y="166" font-size="13" fill="#48606a" text-anchor="middle" font-weight="700">improbable</text>
+<rect x="470" y="149" width="302" height="50" rx="8" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="484" y="170" font-size="14" fill="#0b57a4" text-anchor="start" font-weight="700">No es notifica</text>
+<text x="484" y="189" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">però s&#x27;escriu per què</text>
+<rect x="28" y="284" width="330" height="52" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="193" y="316" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">El risc és alt?</text>
+<polyline points="362,310 466,310" fill="none" stroke="#48606a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f48606a)"/>
+<text x="414" y="302" font-size="13" fill="#48606a" text-anchor="middle" font-weight="700">no</text>
+<rect x="470" y="285" width="302" height="50" rx="8" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="484" y="306" font-size="14" fill="#6a3d9a" text-anchor="start" font-weight="700">N&#x27;hi ha prou amb l&#x27;autoritat</text>
+<text x="484" y="325" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">explica-ho a dins</text>
+<rect x="28" y="226" width="330" height="40" rx="9" fill="#a34700" stroke="#a34700" stroke-width="1.5"/>
+<text x="193" y="251" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Avisa l&#x27;autoritat: 72 hores</text>
+<rect x="28" y="358" width="330" height="40" rx="9" fill="#b3261e" stroke="#b3261e" stroke-width="1.5"/>
+<text x="193" y="383" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Avisa també les persones</text>
+<polyline points="80,118 80,146" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="92" y="138.0" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<polyline points="80,202 80,224" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="92" y="219.0" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<polyline points="80,268 80,282" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<polyline points="80,338 80,356" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="92" y="353.0" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<text x="470" y="244" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">El rellotge corre des que se&#x27;n té</text>
+<text x="470" y="262" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">constància, i el cap de setmana compta.</text>
+<text x="470" y="372" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">RGPD, articles 33 i 34. Ho decideix el responsable;</text>
+<text x="470" y="390" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">tu hi aportes els fets.</text>
+</svg>

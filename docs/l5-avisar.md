@@ -34,13 +34,7 @@ El 5 de febrer de 2027 és divendres: les 72 hores **inclouen el cap de setmana*
 
 ## Cal avisar o no?
 
-```text
-Hi ha dades personals afectades? ── no ──► Registra-ho i mira NIS2/ENS i contractes
-        │ sí
-Hi ha risc per a les persones? ─ improbable ─► No es notifica, però S'ESCRIU per què
-        │ sí
-Notifica a l'autoritat (72 h) ──► Risc ALT? ── sí ──► Avisa també les persones
-```
+[![Dades personals, risc i risc alt: què cal fer a cada resposta](assets/images/cal-avisar.svg){ width="800" loading=lazy }](assets/images/cal-avisar.svg)
 
 Decideix qui és responsable del tractament, amb el delegat de protecció de dades si n'hi ha. **Tu hi aportes els fets**: quines dades, de quanta gent, si estaven xifrades i què s'ha fet. I cal documentar **totes** les bretxes, també les que no es notifiquen.
 
