@@ -5,6 +5,8 @@
 
 ## Els primers cinc minuts
 
+[![Apunta, avisa, aïlla, captura i decideix, amb el que es pot fer i el que no](assets/images/primera-hora.svg){ width="800" loading=lazy }](assets/images/primera-hora.svg)
+
 1. Apunta l'hora i què has vist, amb una foto de la pantalla.
 2. Avisa qui coordina. Per telèfon: el correu pot estar compromès.
 3. **No** iniciïs sessió amb un compte d'administrador del domini a l'equip sospitós. La contrasenya pot quedar-hi, a l'abast de l'intrús.
